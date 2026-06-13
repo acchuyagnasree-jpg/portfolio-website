@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yagna Sree | AWS Cloud Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== LOADER ===== -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-bracket">&lt;</span>YS<span class="loader-bracket">/&gt;</span>
+      </div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Initializing Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- ===== CURSOR ===== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>YagnaSree<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#journey" class="nav-link">Journey</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="#contact" class="btn-hire">Hire Me</a>
+        <div class="hamburger" id="hamburger" aria-label="Toggle menu" role="button" tabindex="0">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Available for Internships</span>
+      </div>
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">
+        <span class="name-line">Yagna</span>
+        <span class="name-line gradient-text">Sree</span>
+      </h1>
+      <div class="hero-roles">
+        <span class="role-prefix">I'm a </span>
+        <span class="typed-text" id="typedText"></span>
+        <span class="typed-cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        B.Tech Student & Aspiring AWS Cloud Engineer passionate about building
+        scalable cloud solutions. Currently on a focused 10-day AWS learning sprint.
+      </p>
+      <div class="hero-cta">
+        <a href="#journey" class="btn-primary">
+          <i class="fas fa-cloud"></i> View My Journey
+        </a>
+        <a href="#contact" class="btn-secondary">
+          <i class="fas fa-envelope"></i> Contact Me
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="10">0</span>
+          <span class="stat-plus">+</span>
+          <p>Days Learning</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="15">0</span>
+          <span class="stat-plus">+</span>
+          <p>AWS Topics</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="5">0</span>
+          <span class="stat-plus">+</span>
+          <p>Projects Built</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="aws-globe">
+        <div class="globe-ring ring-1"></div>
+        <div class="globe-ring ring-2"></div>
+        <div class="globe-ring ring-3"></div>
+        <div class="globe-center">
+          <i class="fab fa-aws globe-icon"></i>
+        </div>
+        <div class="orbit-dot dot-1"><span>EC2</span></div>
+        <div class="orbit-dot dot-2"><span>S3</span></div>
+        <div class="orbit-dot dot-3"><span>RDS</span></div>
+        <div class="orbit-dot dot-4"><span>IAM</span></div>
+        <div class="orbit-dot dot-5"><span>VPC</span></div>
+        <div class="orbit-dot dot-6"><span>Lambda</span></div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get to Know Me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <div class="about-image-card">
+            <div class="image-placeholder">
+              <div class="avatar-ring"></div>
+              <div class="avatar-core">
+                <span class="avatar-initials">YS</span>
+                <div class="avatar-badge"><i class="fab fa-aws"></i></div>
+              </div>
+            </div>
+            <div class="image-card-glow"></div>
+          </div>
+          <div class="about-tech-stack">
+            <div class="tech-badge"><i class="fab fa-aws"></i> AWS</div>
+            <div class="tech-badge"><i class="fab fa-python"></i> Python</div>
+            <div class="tech-badge"><i class="fas fa-cloud"></i> Cloud</div>
+            <div class="tech-badge"><i class="fab fa-linux"></i> Linux</div>
+          </div>
+        </div>
+        <div class="about-content">
+          <h3 class="about-title">Aspiring Cloud Engineer & B.Tech Student</h3>
+          <p class="about-text">
+            Hi! I'm <strong>Yagna Sree</strong>, a passionate B.Tech student who recently
+            embarked on an exciting cloud computing journey. Just 10 days ago, I started
+            diving deep into <strong>Amazon Web Services (AWS)</strong> — and I'm already
+            hooked!
+          </p>
+          <p class="about-text">
+            My goal is to become a <strong>Cloud Solutions Architect</strong>, helping
+            businesses scale and innovate through modern cloud infrastructure. I believe
+            in learning by doing and document every step of my journey.
+          </p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-label"><i class="fas fa-user-graduate"></i> Degree</span>
+              <span class="info-val">B.Tech (CSE)</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label"><i class="fas fa-map-marker-alt"></i> Location</span>
+              <span class="info-val">India</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label"><i class="fas fa-cloud"></i> Focus</span>
+              <span class="info-val">AWS Cloud</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label"><i class="fas fa-briefcase"></i> Status</span>
+              <span class="info-val open-badge">Open to Internships</span>
+            </div>
+          </div>
+          <div class="about-actions">
+            <a href="#journey" class="btn-primary"><i class="fas fa-route"></i> My Journey</a>
+            <a href="mailto:yagnasree@email.com" class="btn-ghost"><i class="fas fa-download"></i> Download CV</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AWS JOURNEY ===== -->
+  <section class="section journey" id="journey">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Story</span>
+        <h2 class="section-title">10-Day AWS <span class="gradient-text">Learning Journey</span></h2>
+        <div class="section-line"></div>
+        <p class="section-subtitle">From zero to cloud — here's everything I learned, day by day.</p>
+      </div>
+
+      <div class="journey-start-badge">
+        <div class="badge-inner">
+          <i class="fas fa-flag"></i>
+          <div>
+            <strong>Journey Started</strong>
+            <span>June 3, 2026 — Day 1</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline">
+
+        <!-- Day 1 -->
+        <div class="timeline-item" data-day="1">
+          <div class="timeline-dot">
+            <span>1</span>
+          </div>
+          <div class="timeline-card">
+            <div class="card-header">
+              <div class="day-badge">Day 01</div>
+              <h3>Cloud Fundamentals & AWS Intro</h3>
+              <span class="card-date"><i class="fas fa-calendar"></i> June 3, 2026</span>
+            </div>
+            <p class="card-desc">Laid the foundation by understanding what cloud computing is and why AWS leads the market.</p>
+            <div class="topics-list">
+              <span class="topic-tag"><i class="fas fa-cloud"></i> What is Cloud Computing?</span>
+              <span class="topic-tag"><i class="fas fa-server"></i> IaaS, PaaS, SaaS</span>
+              <span class="topic-tag"><i class="fab fa-aws"></i> AWS Global Infrastructure</span>
+              <span class="topic-tag"><i class="fas fa-map"></i> Regions & Availability Zones</span>
+            </div>
+            <div class="card-progress">
+              <span>Progress</span>
+              <div class="progress-bar"><div class="progress-fill" data-width="100"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 2 -->
+        <div class="timeline-item" data-day="2">
+          <div class="timeline-dot">
+            <span>2</span>
+          </div>
+          <div class="timeline-card">
+            <div class="card-header">
+              <div class="day-badge">Day 02</div>
+              <h3>IAM — Identity & Access Management</h3>
+              <span class="card-date"><i class="fas fa-calendar"></i> June 4, 2026</span>
+            </div>
+            <p class="card-desc">Mastered the security backbone of AWS — controlling who can access what.</p>
+            <div class="topics-list">
+              <span class="topic-tag"><i class="fas fa-user-shield"></i> Users, Groups & Roles</span>
+              <span class="topic-tag"><i class="fas fa-key"></i> IAM Policies (JSON)</span>
+              <span class="topic-tag"><i class="fas fa-lock"></i> MFA & Best Practices</span>
+              <span class="topic-tag"><i class="fas fa-id-badge"></i> Root vs IAM User</span>
+            </div>
+            <div class="card-progress">
+              <span>Progress</span>
+              <div class="progress-bar"><div class="progress-fill" data-width="95"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 3 -->
+        <div class="timeline-item" data-day="3">
+          <div class="timeline-dot">
+            <span>3</span>
+          </div>
+          <div class="timeline-card">
+            <div class="card-header">
+              <div class="day-badge">Day 03</div>
+              <h3>EC2 — Elastic Compute Cloud</h3>
+              <span class="card-date"><i class="fas fa-calendar"></i> June 5, 2026</span>
+            </div>
+            <p class="card-desc">Launched my first virtual server in the cloud. Explored instance types and pricing models.</p>
+            <div class="topics-list">
+              <span class="topic-tag"><i class="fas fa-server"></i> Launching EC2 Instances</span>
+              <span class="topic-tag"><i class="fas fa-hdd"></i> Instance Types (t2, t3, m5)</span>
+              <span class="topic-tag"><i class="fas fa-terminal"></i> SSH & Key Pairs</span>
+              <span class="topic-tag"><i class="fas fa-tag"></i> On-Demand, Reserved, Spot</span>
+              <span class="topic-tag"><i class="fas fa-shield-alt"></i> Security Groups</span>
+            </div>
+            <div class="card-progress">
+              <span>Progress</span>
+              <div class="progress-bar"><div class="progress-fill" data-width="90"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 4 -->
+        <div class="timeline-item" data-day="4">
+          <div class="timeline-dot">
+            <span>4</span>
+          </div>
+          <div class="timeline-card">
+            <div class="card-header">
+              <div class="day-badge">Day 04</div>
+              <h3>S3 — Simple Storage Service</h3>
+              <span class="card-date"><i class="fas fa-calendar"></i> June 6, 2026</span>
+            </div>
+            <p class="card-desc">Explored AWS's object storage service — created buckets, hosted a static website!</p>
+            <div class="topics-list">
+              <span class="topic-tag"><i class="fas fa-bucket"></i> Buckets & Objects</span>
+              <span class="topic-tag"><i class="fas fa-globe"></i> Static Website Hosting</span>
+              <span class="topic-tag"><i class="fas fa-lock"></i> Bucket Policies & ACLs</span>
+              <span class="topic-tag"><i class="fas fa-layer-group"></i> Storage Classes</span>
+              <span class="topic-tag"><i class="fas fa-history"></i> Versioning</span>
+            </div>
+            <div class="card-progress">
+              <span>Progress</span>
+              <div class="progress-bar"><div class="progress-fill" data-width="92"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 5 -->
+        <div class="timeline-item" data-day="5">
+          <div class="timeline-dot">
+            <span>5</span>
+          </div>
+          <div class="timeline-card">
+            <div class="card-header">
+              <div class="day-badge">Day 05</div>
+              <h3>VPC — Virtual Private Cloud</h3>
+              <span class="card-date"><i class="fas fa-calendar"></i> June 7, 2026</span>
+            </div>
+            <p class="card-desc">Dove into AWS networking — built my own isolated virtual network from scratch.</p>
+            <div class="topics-list">
+              <span class="topic-tag"><i class="fas fa-network-wired"></i> VPC, Subnets (Public/Private)</span>
+              <span class="topic-tag"><i class="fas fa-route"></i> Route Tables & IGW</span>
+              <span class="topic-tag"><i class="fas fa-shield-alt"></i> NACLs vs Security Groups</span>
+              <span class="topic-tag"><i class="fas fa-exchange-alt"></i> NAT Gateway</span>
+            </div>
+            <div class="card-progress">
+              <span>Progress</span>
+              <div class="progress-bar"><div class="progress-fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 6 -->
+        <div class="timeline-item" data-day="6">
+          <div class="timeline-dot">
+            <span>6</span>
+          </div>
+          <div class="timeline-card">
+            <div class="card-header">
+              <div class="day-badge">Day 06</div>
+              <h3>RDS & DynamoDB — Databases</h3>
+              <span class="card-date"><i class="fas fa-calendar"></i> June 8, 2026</span>
+            </div>
+            <p class="card-desc">Compared managed relational and NoSQL database services on AWS.</p>
+            <div class="topics-list">
+              <span class="topic-tag"><i class="fas fa-database"></i> Amazon RDS (MySQL, PostgreSQL)</span>
+              <span class="topic-tag"><i class="fas fa-bolt"></i> DynamoDB (NoSQL)</span>
+              <span class="topic-tag"><i class="fas fa-copy"></i> Multi-AZ & Read Replicas</span>
+              <span class="topic-tag"><i class="fas fa-table"></i> Tables, Items & Attributes</span>
+            </div>
+            <div class="card-progress">
+              <span>Progress</span>
+              <div class="progress-bar"><div class="progress-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 7 -->
+        <div class="timeline-item" data-day="7">
+          <div class="timeline-dot">
+            <span>7</span>
+          </div>
+          <div class="timeline-card">
+            <div class="card-header">
+              <div class="day-badge">Day 07</div>
+              <h3>Lambda & Serverless Computing</h3>
+              <span class="card-date"><i class="fas fa-calendar"></i> June 9, 2026</span>
+            </div>
+            <p class="card-desc">Discovered the power of serverless — ran code without managing any servers!</p>
+            <div class="topics-list">
+              <span class="topic-tag"><i class="fas fa-code"></i> AWS Lambda Functions</span>
+              <span class="topic-tag"><i class="fas fa-plug"></i> Triggers & Event Sources</span>
+              <span class="topic-tag"><i class="fas fa-project-diagram"></i> API Gateway Integration</span>
+              <span class="topic-tag"><i class="fas fa-dollar-sign"></i> Pay-per-invocation Model</span>
+            </div>
+            <div class="card-progress">
+              <span>Progress</span>
+              <div class="progress-bar"><div class="progress-fill" data-width="78"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 8 -->
+        <div class="timeline-item" data-day="8">
+          <div class="timeline-dot">
+            <span>8</span>
+          </div>
+          <div class="timeline-card">
+            <div class="card-header">
+              <div class="day-badge">Day 08</div>
+              <h3>CloudWatch, SNS & SQS — Monitoring</h3>
+              <span class="card-date"><i class="fas fa-calendar"></i> June 10, 2026</span>
+            </div>
+            <p class="card-desc">Learned to monitor, alert, and decouple AWS applications using messaging services.</p>
+            <div class="topics-list">
+              <span class="topic-tag"><i class="fas fa-chart-line"></i> CloudWatch Metrics & Logs</span>
+              <span class="topic-tag"><i class="fas fa-bell"></i> CloudWatch Alarms</span>
+              <span class="topic-tag"><i class="fas fa-broadcast-tower"></i> SNS Topics & Subscriptions</span>
+              <span class="topic-tag"><i class="fas fa-list"></i> SQS Queues</span>
+            </div>
+            <div class="card-progress">
+              <span>Progress</span>
+              <div class="progress-bar"><div class="progress-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 9 -->
+        <div class="timeline-item" data-day="9">
+          <div class="timeline-dot">
+            <span>9</span>
+          </div>
+          <div class="timeline-card">
+            <div class="card-header">
+              <div class="day-badge">Day 09</div>
+              <h3>Auto Scaling & Load Balancing</h3>
+              <span class="card-date"><i class="fas fa-calendar"></i> June 11, 2026</span>
+            </div>
+            <p class="card-desc">Built scalable and highly available architectures that handle traffic spikes automatically.</p>
+            <div class="topics-list">
+              <span class="topic-tag"><i class="fas fa-expand-arrows-alt"></i> Auto Scaling Groups</span>
+              <span class="topic-tag"><i class="fas fa-balance-scale"></i> Application Load Balancer</span>
+              <span class="topic-tag"><i class="fas fa-sliders-h"></i> Scaling Policies</span>
+              <span class="topic-tag"><i class="fas fa-heartbeat"></i> Health Checks</span>
+            </div>
+            <div class="card-progress">
+              <span>Progress</span>
+              <div class="progress-bar"><div class="progress-fill" data-width="70"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 10 -->
+        <div class="timeline-item" data-day="10">
+          <div class="timeline-dot active-dot">
+            <span>10</span>
+          </div>
+          <div class="timeline-card featured-card">
+            <div class="card-header">
+              <div class="day-badge current-day">Day 10 🔥 Today</div>
+              <h3>CloudFormation & IaC</h3>
+              <span class="card-date"><i class="fas fa-calendar"></i> June 12, 2026</span>
+            </div>
+            <p class="card-desc">Exploring Infrastructure as Code — automating entire AWS environments with templates.</p>
+            <div class="topics-list">
+              <span class="topic-tag"><i class="fas fa-file-code"></i> CloudFormation Templates (YAML)</span>
+              <span class="topic-tag"><i class="fas fa-layer-group"></i> Stacks & Resources</span>
+              <span class="topic-tag"><i class="fas fa-sync"></i> Change Sets</span>
+              <span class="topic-tag"><i class="fas fa-code-branch"></i> Infrastructure as Code Concepts</span>
+            </div>
+            <div class="card-progress">
+              <span>Progress</span>
+              <div class="progress-bar"><div class="progress-fill" data-width="60"></div></div>
+            </div>
+            <div class="in-progress-badge"><i class="fas fa-spinner fa-spin"></i> In Progress</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- What's Next -->
+      <div class="whats-next">
+        <h3><i class="fas fa-road"></i> What's Next on My Roadmap</h3>
+        <div class="next-grid">
+          <div class="next-item"><i class="fas fa-certificate"></i><span>AWS SAA-C03 Certification</span></div>
+          <div class="next-item"><i class="fab fa-docker"></i><span>Docker & ECS/EKS</span></div>
+          <div class="next-item"><i class="fas fa-infinity"></i><span>CI/CD with CodePipeline</span></div>
+          <div class="next-item"><i class="fas fa-brain"></i><span>AWS ML & AI Services</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Technical Skills</span>
+        <h2 class="section-title">My <span class="gradient-text">Skill Set</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <div class="category-header">
+            <i class="fab fa-aws"></i>
+            <h3>AWS Services</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span>EC2 & VPC</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>S3 & Storage</span><span>88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>IAM & Security</span><span>90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Lambda / Serverless</span><span>75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>RDS & DynamoDB</span><span>78%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="category-header">
+            <i class="fas fa-code"></i>
+            <h3>Programming</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span>Python</span><span>80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>HTML & CSS</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>JavaScript</span><span>70%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>SQL</span><span>75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Bash/Shell</span><span>65%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="category-header">
+            <i class="fas fa-tools"></i>
+            <h3>Tools & Others</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span>AWS CLI</span><span>72%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Git & GitHub</span><span>82%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Linux (Ubuntu)</span><span>70%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>VS Code</span><span>88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>CloudFormation</span><span>60%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- AWS Service Badges -->
+      <div class="aws-badges-section">
+        <h3>AWS Services I've Explored</h3>
+        <div class="aws-badges">
+          <div class="aws-badge-item"><i class="fas fa-server"></i><span>EC2</span></div>
+          <div class="aws-badge-item"><i class="fas fa-hdd"></i><span>S3</span></div>
+          <div class="aws-badge-item"><i class="fas fa-user-lock"></i><span>IAM</span></div>
+          <div class="aws-badge-item"><i class="fas fa-network-wired"></i><span>VPC</span></div>
+          <div class="aws-badge-item"><i class="fas fa-database"></i><span>RDS</span></div>
+          <div class="aws-badge-item"><i class="fas fa-bolt"></i><span>DynamoDB</span></div>
+          <div class="aws-badge-item"><i class="fas fa-code"></i><span>Lambda</span></div>
+          <div class="aws-badge-item"><i class="fas fa-chart-bar"></i><span>CloudWatch</span></div>
+          <div class="aws-badge-item"><i class="fas fa-bell"></i><span>SNS</span></div>
+          <div class="aws-badge-item"><i class="fas fa-list-alt"></i><span>SQS</span></div>
+          <div class="aws-badge-item"><i class="fas fa-project-diagram"></i><span>API Gateway</span></div>
+          <div class="aws-badge-item"><i class="fas fa-file-alt"></i><span>CloudFormation</span></div>
+          <div class="aws-badge-item"><i class="fas fa-expand-arrows-alt"></i><span>Auto Scaling</span></div>
+          <div class="aws-badge-item"><i class="fas fa-balance-scale"></i><span>ELB</span></div>
+          <div class="aws-badge-item"><i class="fas fa-shield-alt"></i><span>Security Groups</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Cloud <span class="gradient-text">Projects</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-icon-wrap">
+              <i class="fas fa-globe project-icon"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" aria-label="View Project"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="overlay-btn" aria-label="View Code"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">S3</span><span class="ptag">CloudFront</span><span class="ptag">Route 53</span>
+            </div>
+            <h3>Static Website on AWS</h3>
+            <p>Hosted a fully static website using S3 for storage, CloudFront as CDN, and Route 53 for DNS management.</p>
+            <div class="project-footer">
+              <span class="project-status live"><span class="status-dot"></span>Live</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-icon-wrap">
+              <i class="fas fa-server project-icon"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" aria-label="View Project"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="overlay-btn" aria-label="View Code"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">EC2</span><span class="ptag">VPC</span><span class="ptag">Security Groups</span>
+            </div>
+            <h3>2-Tier Web Architecture</h3>
+            <p>Deployed a web application using EC2 instances inside a custom VPC with public and private subnets.</p>
+            <div class="project-footer">
+              <span class="project-status live"><span class="status-dot"></span>Live</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-icon-wrap">
+              <i class="fas fa-bell project-icon"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" aria-label="View Project"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="overlay-btn" aria-label="View Code"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">Lambda</span><span class="ptag">SNS</span><span class="ptag">CloudWatch</span>
+            </div>
+            <h3>Serverless Alert System</h3>
+            <p>Built a serverless function triggered by CloudWatch alarms that sends email notifications via SNS.</p>
+            <div class="project-footer">
+              <span class="project-status completed"><span class="status-dot"></span>Completed</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-icon-wrap">
+              <i class="fas fa-database project-icon"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" aria-label="View Project"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="overlay-btn" aria-label="View Code"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">DynamoDB</span><span class="ptag">Lambda</span><span class="ptag">API Gateway</span>
+            </div>
+            <h3>Serverless REST API</h3>
+            <p>Created a fully serverless CRUD API using Lambda functions, API Gateway, and DynamoDB as the backend.</p>
+            <div class="project-footer">
+              <span class="project-status completed"><span class="status-dot"></span>Completed</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-icon-wrap">
+              <i class="fas fa-file-code project-icon"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" aria-label="View Project"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="overlay-btn" aria-label="View Code"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">CloudFormation</span><span class="ptag">IaC</span><span class="ptag">YAML</span>
+            </div>
+            <h3>IaC with CloudFormation</h3>
+            <p>Automated the provisioning of a complete VPC + EC2 environment using CloudFormation YAML templates.</p>
+            <div class="project-footer">
+              <span class="project-status progress"><span class="status-dot"></span>In Progress</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's Talk</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <div class="section-line"></div>
+        <p class="section-subtitle">Looking for internship opportunities. Let's connect!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Let's Build Something Together</h3>
+          <p>I'm actively seeking cloud internship opportunities where I can contribute and grow. Feel free to reach out!</p>
+          <div class="contact-links">
+            <a href="mailto:yagnasree@email.com" class="contact-link">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <span>yagnasree@email.com</span>
+              </div>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>linkedin.com/in/yagnasree</span>
+              </div>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <div class="contact-icon"><i class="fab fa-github"></i></div>
+              <div>
+                <strong>GitHub</strong>
+                <span>github.com/yagnasree</span>
+              </div>
+            </a>
+          </div>
+          <div class="internship-card">
+            <div class="internship-icon"><i class="fas fa-briefcase"></i></div>
+            <div>
+              <strong>Open to Internships</strong>
+              <p>Cloud Engineering · DevOps · Backend Development</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <div class="input-wrap">
+                <i class="fas fa-user"></i>
+                <input type="text" id="name" name="name" placeholder="John Doe" required autocomplete="name" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <div class="input-wrap">
+                <i class="fas fa-envelope"></i>
+                <input type="email" id="email" name="email" placeholder="john@company.com" required autocomplete="email" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <div class="input-wrap">
+                <i class="fas fa-tag"></i>
+                <input type="text" id="subject" name="subject" placeholder="Internship Opportunity" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <div class="input-wrap textarea-wrap">
+                <i class="fas fa-comment-alt"></i>
+                <textarea id="message" name="message" rows="5" placeholder="I'd like to discuss an internship opportunity..." required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn-submit">
+              <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+              <span class="btn-success hidden"><i class="fas fa-check"></i> Message Sent!</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>YagnaSree<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-tagline">Building the future, one cloud service at a time ☁️</p>
+      <div class="footer-social">
+        <a href="mailto:yagnasree@email.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      </div>
+      <p class="footer-copy">© 2026 Yagna Sree. Designed & Built with <span class="heart">♥</span> and ☁️ AWS</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
